@@ -1,0 +1,17 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#photo-output {
+  max-height: 500px;   /* shrink width */
+  width: auto;   /* keeps aspect ratio */
+  border-radius: 10px; /* optional, rounded corners */
+  margin-top: 10px;    /* spacing */
+}
+
+.photo-container {
+    max-height: 100px;
+}
